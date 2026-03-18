@@ -15,6 +15,8 @@ It shows real-time weather for your current location 🌍 (using Geolocation) or
 
 ✅ 5-Day Forecast with icons and details
 
+✅ Celsius/Fahrenheit unit toggle
+
 ✅ Beautiful modern UI (mobile-first, responsive, and clean design)
 
 ✅ Built with pure JavaScript (no frameworks needed)

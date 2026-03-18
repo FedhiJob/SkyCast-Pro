@@ -94,6 +94,18 @@ header .logo {
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
 }
 
+#unitToggle {
+  padding: 12px 16px;
+  font-size: 0.95rem;
+  min-width: 60px;
+}
+
+#unitToggle:hover {
+  background: #f0f0f0;
+  color: #00f2fe;
+  transform: translateY(-2px);
+}
+
 .search-box button:hover {
   background: #f0f0f0;
   color: #00f2fe;
